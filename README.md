@@ -36,12 +36,6 @@ npm install
 
 Set the MongoDB connection string through the `MONGODB` environment variable:
 
-```bash
-export MONGODB="mongodb://localhost:27017/short-url"
-```
-
-If `MONGODB` is not set, the application uses `mongodb://localhost:27017/short-url` by default.
-
 ## Run the Application
 
 ```bash
